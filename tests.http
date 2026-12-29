@@ -1,0 +1,50 @@
+### 1. Créer un patient
+POST http://localhost:8080/api/patients
+Content-Type: application/json
+
+{
+  "nom": "Ahmed Alami",
+  "dateNaissance": "1990-05-12",
+  "genre": "M",
+  "telephone": "0600000001"
+}
+
+### 2. Lister les patients
+GET http://localhost:8080/api/patients
+
+### 3. Créer un médecin
+POST http://localhost:8080/api/medecins
+Content-Type: application/json
+
+{
+  "nom": "Dr. Karim Idrissi",
+  "specialite": "Cardiologie",
+  "email": "karim@cabinet.ma"
+}
+
+### 4. Lister les médecins
+GET http://localhost:8080/api/medecins
+
+### 5. Créer un rendez-vous
+POST http://localhost:8080/api/rendezvous
+Content-Type: application/json
+
+{
+  "dateRdv": "2026-05-10",
+  "statut": "PLANIFIE",
+  "patient": { "id": 1 },
+  "medecin": { "id": 1 }
+}
+
+### 6. Lister les rendez-vous
+GET http://localhost:8080/api/rendezvous
+
+### 7. Créer une consultation
+POST http://localhost:8080/api/consultations
+Content-Type: application/json
+
+{
+  "dateConsultation": "2026-05-10",
+  "rapport": "Patient en bonne santé",
+  "rendezVous": { "id": 1 }
+}
